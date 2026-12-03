@@ -1,0 +1,30 @@
+{
+  "retrieval_evaluation": {
+    "dataset_size": 5,
+    "qdrant_vector_search": {
+      "hit_at_1": 0.4,
+      "hit_at_3": 0.8,
+      "mrr_at_10": 0.64
+    },
+    "qdrant_plus_bge_reranker": {
+      "hit_at_1": 1.0,
+      "hit_at_3": 1.0,
+      "mrr_at_10": 1.0
+    }
+  },
+  "agent_evaluation": {
+    "dataset_size": 5,
+    "tool_routing_accuracy": 1.0
+  },
+  "answer_evaluation": {
+    "dataset_size": 3,
+    "correctness": 1.0,
+    "groundedness": 1.0,
+    "citation_quality": 1.0
+  },
+  "notes": [
+    "Evaluation sets are small manually constructed development sets.",
+    "Scores should be interpreted as project-level offline evaluation results.",
+    "The answer evaluation pipeline includes document context and tool observations."
+  ]
+}
